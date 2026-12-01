@@ -1,0 +1,17 @@
+{
+  "name": "School Hub",
+  "short_name": "Hub",
+  "description": "Je modules vinden en bedienen",
+  "lang": "nl",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0b1020",
+  "theme_color": "#0b1020",
+  "icons": [
+    { "src": "/iconen/hub-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/iconen/hub-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/iconen/hub-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "/iconen/hub.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

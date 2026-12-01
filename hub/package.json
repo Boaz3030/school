@@ -1,0 +1,18 @@
+{
+  "name": "school-hub",
+  "version": "0.1.0",
+  "private": true,
+  "description": "School Hub: modules (ESP, LOGO, robotarm) vinden en bedienen",
+  "main": "hub/server.js",
+  "scripts": {
+    "start": "node hub/server.js",
+    "test": "node --test test/hub.test.js"
+  },
+  "engines": {
+    "node": ">=16"
+  },
+  "dependencies": {
+    "multicast-dns": "^7.2.5",
+    "serialport": "^12.0.0"
+  }
+}

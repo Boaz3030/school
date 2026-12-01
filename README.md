@@ -34,3 +34,8 @@ Toont de eigen wifi, welk netwerk hij probeert, of het lukt, het IP adres en elk
 
 De pagina staat in `onderhoud/pagina.html`, de rest van het script in `onderhoud/sketch_bron.ino`.
 Na een wijziging: `python3 onderhoud/maak_sketch.py` maakt `esp_lamp_online.ino` opnieuw.
+
+## School Hub
+
+In de map [`hub`](hub/) staat de **School Hub**: één pagina om modules te vinden en te bedienen
+(een ESP, een Siemens LOGO! of een robotarm), en om de wifi te kiezen. Zie [hub/README.md](hub/README.md).
